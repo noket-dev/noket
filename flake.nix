@@ -22,7 +22,7 @@
       inherit version;
       src = pkgs.lib.cleanSource self;
 
-      vendorHash = "sha256-GYediLkYovjxBG/fqy8lIzOPF1J1M+vud+OmyhftKHs=";
+      vendorHash = "sha256-PUoIuI/BUj2JTLYdIbQX+b6oJL7btUsS6ovFh28QTqc=";
 
       subPackages = ["cmd/noket" "cmd/noketd"];
 
